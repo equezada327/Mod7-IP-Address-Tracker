@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IP Address Tracker</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header>
+    <h1>IP Address Tracker</h1>
+    <form id="search-form" novalidate>
+      <label for="search-input" class="sr-only">Search IP or domain</label>
+      <input id="search-input" type="text" placeholder="Search for any IP address or domain" />
+      <button type="submit" aria-label="Search">
+        
+        &#8250;
+      </button>
+    </form>
+  </header>
+
+  <main>
+  <div class="container">
+    <section class="info-box" aria-live="polite" aria-atomic="true">
+      <div class="info-item">
+        <div class="label">IP ADDRESS</div>
+        <div id="ip" class="value"></div>
+      </div>
+      <div class="info-item">
+        <div class="label">LOCATION</div>
+        <div id="location" class="value"></div>
+      </div>
+      <div class="info-item">
+        <div class="label">TIMEZONE</div>
+        <div id="timezone" class="value"></div>
+      </div>
+      <div class="info-item">
+        <div class="label">ISP</div>
+        <div id="isp" class="value"></div>
+      
+    </section>
+  </div>  
+    <p id="error" role="alert" aria-live="assertive"></p>
+
+    <div id="map"></div>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>. 
+    Coded by <a href="#">Enrique Quezada</a>.
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" defer></script>
+  <script type="module" src="./src/script.js"></script>
+</body>
+</html>
